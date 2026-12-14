@@ -1,31 +1,34 @@
-# Calculator
+Calculator App
 
-A small software project for performing calculations.
+A simple and user-friendly calculator application designed to perform basic mathematical operations quickly and accurately. The application provides a clean interface that allows users to carry out everyday calculations with ease.
 
-## Overview
+🚀 Features
 
-This repository is in its initial stage. The implementation, supported operations, and runtime requirements have not yet been added.
+* Addition (+)
+* Subtraction (-)
+* Multiplication (×)
+* Division (÷)
+* Clear (AC) functionality to reset calculations.
+* Delete functionality to remove the last entered digit.
+* Real-time display of input and results.
+* Simple and intuitive user interface.
+* Error handling for invalid mathematical operations, such as division by zero.
 
-## Getting Started
+🛠️ Technologies Used
 
-Clone the repository:
+* Programming Language: [Java]
+* Development Environment: [Vs code]
 
-```bash
-git clone https://github.com/LuchyBenard/Calculator.git
-cd Calculator
-```
+📂 Project Structure
 
-Setup and usage instructions will be added as the application is implemented.
+calculator/
+│
+├── src/
+│   └── main files
+│
+├── assets/
+│   └── images and resources
+│
+└── README.md
 
-## Contributing
-
-Contributions are welcome. Before opening a pull request:
-
-1. Create a branch for your changes.
-2. Keep changes focused and easy to review.
-3. Add tests for new behavior when an implementation is added.
-4. Update this README if setup or usage instructions change.
-
-## License
-
-No license has been added to this repository. Please contact the repository owner before using it outside personal or experimental purposes.
+The project structure may vary depending on the technology used.
