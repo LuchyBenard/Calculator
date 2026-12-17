@@ -2,7 +2,7 @@ Calculator App
 
 A simple and user-friendly calculator application designed to perform basic mathematical operations quickly and accurately. The application provides a clean interface that allows users to carry out everyday calculations with ease.
 
-🚀 Features
+Features
 
 * Addition (+)
 * Subtraction (-)
@@ -14,7 +14,7 @@ A simple and user-friendly calculator application designed to perform basic math
 * Simple and intuitive user interface.
 * Error handling for invalid mathematical operations, such as division by zero.
 
-🛠️ Technologies Used
+Technologies Used
 
 * Programming Language: [Java]
 * Development Environment: [Vs code]
