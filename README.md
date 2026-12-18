@@ -17,7 +17,7 @@ Features
 Technologies Used
 
 * Programming Language: [Java]
-* Development Environment: [Vs code]
+* Development Environment: [Vs code] [IntelliJ]
 
 📂 Project Structure
 
