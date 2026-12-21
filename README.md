@@ -19,7 +19,7 @@ Technologies Used
 * Programming Language: [Java]
 * Development Environment: [Vs code] [IntelliJ]
 
-📂 Project Structure
+Project Structure
 
 calculator/
 │
