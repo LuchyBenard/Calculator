@@ -2,7 +2,7 @@ Calculator App
 
 A simple and user-friendly calculator application designed to perform basic mathematical operations quickly and accurately. The application provides a clean interface that allows users to carry out everyday calculations with ease.
 
-Features
+Features included:
 
 * Addition (+)
 * Subtraction (-)
