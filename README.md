@@ -31,4 +31,3 @@ calculator/
 │
 └── README.md
 
-The project structure may vary depending on the technology used.
