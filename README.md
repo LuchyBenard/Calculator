@@ -16,7 +16,10 @@ Features included:
 
 Technologies Used
 
-* Programming Language: [Java] [MySQL]
+* Programming Language: [Java
+* 
+
+
 * Development Environment: [Vs code] [IntelliJ]
 
 Project Structure
