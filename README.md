@@ -16,9 +16,7 @@ Features included:
 
 Technologies Used
 
-* Programming Language: [Java
-* 
-
+* Programming Language: [Java]
 
 * Development Environment: [Vs code] [IntelliJ]
 
